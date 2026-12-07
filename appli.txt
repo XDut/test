@@ -1,0 +1,65 @@
+Rewrite in your own language:
+
+
+1. What prompted you to apply now, and what do you want to get out of this course?
+Recommended answer — 95 words
+
+Working as an AI Engineer while independently exploring technical AI safety has made me increasingly aware of the gap between building capable AI systems and ensuring advanced AI develops safely. Building my own LLM evaluations has strengthened this interest, but also made me question which technical interventions would be most consequential.
+
+Through this course, I want to:
+- Develop an evidence-based understanding of AGI trajectories, catastrophic risks, and potential interventions.
+- Understand how technical safety, governance, and institutional incentives interact.
+- Identify where my engineering skills can have the greatest marginal impact.
+- Translate these insights into a concrete six-month research and career development plan.
+
+
+2. What matters most to you in your career, and what's one decision you've made that shows it?
+Recommended answer — within 150 words
+
+What matters most to me is using my technical capabilities to work on consequential problems, while retaining the intellectual independence to question whether the problems I am solving are the right ones.
+
+My experiences as an AI Engineer at Amneal and ML Intern at IIT Ropar have helped me develop both research-oriented thinking and practical engineering skills. However, one decision that best reflects my priorities was choosing to dedicate time outside my professional responsibilities to technical AI safety.
+
+Rather than focusing exclusively on conventional AI engineering upskilling, I explored the ARENA curriculum, studied AI safety resources, and independently built evaluation projects investigating LLM behavior.
+
+This reflects my desire to not only become better at building AI systems but also contribute to understanding and mitigating their risks. Long-term, I want my career decisions to be guided by the significance of the problems I address, rather than solely by conventional markers of professional success.
+
+
+3. Engaged in AI Safety:
+
+I have pursued technical AI safety through independent learning and practical experimentation.
+
+**Independent learning:** ARENA (Chapters 1, 2 and 4), 80,000 Hours’ technical AI safety resources, and Awesome AI Safety.
+
+**Independent projects:**
+
+- **Syco-Eval:** Built a sycophancy evaluation framework using 100 paired factual questions, measuring baseline accuracy, incorrect agreement and conditional answer-switching under user pressure.
+  https://github.com/XDut/Syco-Eval
+- **Mini-Eval:** Built an evaluation framework assessing whether LLMs appropriately abstain from answering unanswerable questions rather than hallucinating.
+  https://github.com/XDut/Mini-Eval
+
+Both projects feature browser-based deployments without inference API keys. These explorations strengthened my understanding of behavioral alignment, evaluation design, and the limitations of small-scale safety benchmarks.
+(different project list)
+
+
+4. Skills:
+
+- **Machine learning:** ML research internship at IIT Ropar involving Python, scikit-learn, XGBoost, machine learning algorithms and model evaluation.
+- **Deep learning and LLMs:** Familiarity with PyTorch, Hugging Face Transformers, neural networks, gradient descent, backpropagation, loss functions, LLM pretraining and supervised fine-tuning (SFT).
+- **AI engineering:** Developing AI applications, model integration, inference, architectural redesign and browser-based deployment at Amneal.
+- **LLM alignment and evaluation:** Exploring answerability, sycophancy, behavioural metrics and human-assisted evaluation through Mini Eval.
+- **AI control and scalable oversight:** Exploring monitoring, auditing, safety–utility trade-offs and AI judge reliability through AI-assisted prototypes ControlLab and OversightBench.
+- **Research and analytical thinking:** Experimental design, comparative analysis, hypothesis formulation and assessment of methodological limitations.
+- **Systems and strategic thinking:** Balancing technical feasibility, deployment constraints and risk mitigation.
+- **Technical communication:** Documenting methodologies, implementations and limitations through GitHub repositories and demonstrations.
+
+
+5. Write in this manner:
+
+At Amneal, I built an internal application to address a team's operational needs. Although the initial standalone executable was functional, organizational restrictions on executable files prevented its intended deployment.
+
+Rather than abandoning the project, I took ownership of redesigning it as a browser-based application. This involved reconsidering model selection, replacing components dependent on the original runtime, adapting application logic to JavaScript, and resolving compatibility issues. The challenge was preserving the application's core functionality while working within organizational and technical constraints.
+
+I successfully ported the application to a browser-compatible format, addressing the original deployment barrier through architectural changes.
+
+This experience taught me that engineering success depends not only on technical functionality but also on practical usability and an understanding of institutional constraints. I am particularly proud of taking responsibility for solving the underlying problem, adapting my approach when necessary, and delivering a viable alternative rather than accepting the initial obstacle.

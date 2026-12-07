@@ -1,0 +1,27 @@
+Skill	Evidence
+Python	Internship and projects
+Scikit-learn	IIT Ropar
+XGBoost	IIT Ropar
+Machine learning algorithms	IIT Ropar
+AI/ML engineering	Amneal
+Model integration and deployment	Amneal
+Systems thinking	Amneal, ControlLab
+PyTorch	Mini Eval, AlignTune
+Hugging Face Transformers	Mini Eval, AlignTune
+LLM inference	Mini Eval, ControlLab
+Supervised fine-tuning (SFT)	AlignTune
+LoRA	AlignTune
+Gradient descent and backpropagation	AlignTune
+Loss functions and optimization	AlignTune
+Neural network training	AlignTune
+LLM evaluation	Mini Eval, AlignTune
+Behavioural alignment	Mini Eval, AlignTune
+AI control	ControlLab
+Scalable oversight	ControlLab (limited), OversightBench
+Experimental design	Internship and projects
+Analytical thinking	Internship and projects
+Research	IIT Ropar, two manuscripts
+Written communication	Research manuscripts
+Technical communication	GitHub documentation
+Strategic thinking	Amneal, ControlLab
+AGI risk understanding	Requires separate demonstration
