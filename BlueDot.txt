@@ -2,6 +2,9 @@
 
 Through this course, I want to build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
 
+[When she applied to our Alignment course in 2024, she was a data scientist at a medical device company. She wrote in her application: "I believe my skills could have a greater impact in the AI safety space, as opposed to applied ML in the medical device area."
+
+The course was her first organized step into AI safety. She quit her job after completing it and went all in. Next came Cambridge AI Safety Hub, Tutke, LASR Labs. And now Apollo.]
 
 
 2. I had always wanted to contribute to AI. 
@@ -10,11 +13,13 @@ I want my career to be AI-aligned, be it Core AI, Applied AI, Technical AI Safet
 
 Aim to build multi-agent multimodal systems (present day equivalent of AGI)
 
+
 3. Projects I’ve worked on:
 Mini-Eval: Description and link. 
 
 Started reading up ARENA Curriculum (Chapters 1, 3, 4)
 Build a project called Mini-Eval: 
+
 
 4. Skills:
 
