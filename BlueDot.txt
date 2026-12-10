@@ -1,4 +1,4 @@
-1. Working as an AI Engineer, I am mainly involved with RAG, VectorDB, LLMs. But I really wanted to explore the Safety side of AI, not just the ... side. So I started learning from resources and building my projects, but I was looking for an official program to help build my fundamentals and get a proper roadmap on how to go about contributing to the fast moving and fast changing field of in AI/AGI Safety/Strategy. 
+1. Working as an AI Engineer, I am mainly involved with RAG, VectorDB, LLMs. But I really wanted to explore the Safety side of AI, not just the engineering side. So I started learning from resources and building my projects, but I was looking for an official program to help build my fundamentals and get a proper roadmap on how to go about contributing to the fast moving and fast changing field of in AI/AGI Safety/Strategy. 
 
 Through this course, I want to build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
 
