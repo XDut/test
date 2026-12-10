@@ -1,0 +1,37 @@
+1. Working as an AI Engineer, I am mainly involved with RAG, VectorDB, LLMs. But I really wanted to explore the Safety side of AI, not just the ... side. So I started learning from resources and building my projects, but I was looking for an official program to help build my fundamentals and get a proper roadmap on how to go about contributing to the fast moving and fast changing field of in AI/AGI Safety/Strategy. 
+
+Through this course, I want to build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
+
+
+
+2. I had always wanted to contribute to AI. 
+So literally so, that I quit my job as a Data Engineer at my previous company, to prepare for AI Engineer roles for a year, and finally got into my current company as an AI Engineer. 
+I want my career to be AI-aligned, be it Core AI, Applied AI, Technical AI Safety. But I am very interested in going into Technical AI Safety in the future. Motivation also for the course, starting from scratch.
+
+Aim to build multi-agent multimodal systems (present day equivalent of AGI)
+
+3. Projects I’ve worked on:
+Mini-Eval: Description and link. 
+
+Started reading up ARENA Curriculum (Chapters 1, 3, 4)
+Build a project called Mini-Eval: 
+
+4. Skills:
+
+ML: Python, NumPy, Pandas, Scikit-learn, XGBoost, ML Algos (list:) (Eval?) (ML Intern at IIT Ropar)
+DL: PyTorch, HuggingFace Transformers, Neural Networks, Gradient Descent, Backpropagation, Loss Functions
+AI: **Deep learning and LLMs:** Familiarity with PyTorch, Hugging Face Transformers, neural networks, gradient descent, backpropagation, loss functions, LLM pretraining and supervised fine-tuning (SFT), AI engineering:** Developing AI applications, model integration, inference, architectural redesign and browser-based deployment at Amneal.
+LLM alignment and evaluation: Exploring answerability, sycophancy, behavioural metrics (Mini-Eval).
+Research and analytical thinking: Experimental design, comparative analysis, hypothesis formulation and assessment of methodological limitations.
+Systems and strategic thinking:** Balancing technical feasibility, deployment constraints and risk mitigation.
+Technical communication:** Documenting methodologies, implementations and limitations through README files.
+
+
+5. As an AI Engineer at Amneal, I was asked to build and deliver a Pharma GMP document(s) error checking / cross-checking app. I built the app in .exe format because it had requirements for which a backend would have been needed. But our IT team made it very difficult to get an app signing certificate. As it was an unsigned app, during delivering the app to the team over Teams / Outlook, it got flagged and could not be delivered.
+
+So I reverse-engineered the entire app into a web-based HTML application, ensuring all core functionalities were preserved, replacing PyMuPDF with PDF.js, RapidOCR with PaddleOCR/ONNX Runtime Web, Python Rules/Logic with JS Rules/Logic, SQLite-based Local Cache with IndexedDB, Native Windows (x64) Executable to JS with WebAssembly (WASM). This involved overcoming several technical challenges and despite the limitations and complexities, I successfully delivered the app within the stipulated timeline.
+
+The Technical Writing team uses it daily now for checking for errors in mass locally in their GMP Documents.
+
+
+
