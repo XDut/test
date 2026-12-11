@@ -16,26 +16,23 @@ The course was her first organized step into AI safety. She quit her job after c
 
 
 
-3. I started engaging with the field of Technical AI Safety in early 2026. 
-Read up ... (ARENA Chapter 1 and 3 only)
-Build 2 projects - descriptions Projects I’ve worked on:
-AGI Compass and Mini-Eval
-
-I've taken the DeepMind AGI Safety Short Course (cert no if any/marks if any)
-And I've built this project (remove the eval one) (check if its good or not)
+3. I've recently delved into AI Safety.
+I've taken the Google DeepMind AGI Safety Course.
+And I've build a project pertaining to AGI strategy. 
+AGI Compass - An interactive framework exploring AGI strategy through AI developer competition, capability trajectories, systemic risks, and safety interventions.
+(https://github.com/XDut/AGI-Compass)
 
 
 
 4. Skills:
 
-ML: Python, NumPy, Pandas, Scikit-learn, XGBoost, ML Algos (list:) (Eval?) (ML Intern at IIT Ropar)
+ML: Python, NumPy, Pandas, Scikit-learn, XGBoost
 DL: PyTorch, HuggingFace Transformers, Neural Networks, Gradient Descent, Backpropagation, Loss Functions
 AI: **Deep learning and LLMs:** Familiarity with PyTorch, Hugging Face Transformers, neural networks, gradient descent, backpropagation, loss functions, LLM pretraining and supervised fine-tuning (SFT), AI engineering:** Developing AI applications, model integration, inference, architectural redesign and browser-based deployment at Amneal.
-Research and analytical thinking: Experimental design, comparative analysis, hypothesis formulation and assessment of methodological limitations.
-Systems and strategic thinking:** Balancing technical feasibility, deployment constraints and risk mitigation.
-Technical communication:** Documenting methodologies, implementations and limitations through github README.md files.
+Research and analytical thinking: Experimental design, comparative analysis, hypothesis formulation, methodological limitations assessment.
+Systems and strategic thinking: Balancing technical feasibility, deployment constraints and risk mitigation.
+Technical communication: Documenting methodologies, implementations and limitations through github README.md files.
 
-[LLM alignment and evaluation: Exploring answerability, sycophancy, behavioural metrics (Mini-Eval).]
 
 
 5. As an AI Engineer at Amneal, I was asked to build and deliver a Pharma GMP document(s) error checking / cross-checking app. I built the app in .exe format because it had requirements for which a backend would have been needed. But our IT team made it very difficult to get an app signing certificate. As it was an unsigned app, during delivering the app to the team over Teams / Outlook, it got flagged and could not be delivered.
