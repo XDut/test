@@ -3,7 +3,7 @@ AGI Strategy Application:
 
 
 
-1. Working as an AI Engineer, I'm primarily involved with RAG, VectorDB, LLMs, Agents, Inference i.e. the engineering aspect of AI. But I really wanted to explore the safety and strategy aspect of AI and AGI, not just the engineering aspect. So I started learning from resources like ARENA and built some projects, but I'm looking for a structured course to help build my AI Safety / AGI Strategy fundamentals and get a proper roadmap on how to go about contributing to this fast moving and fast changing field.
+1. Working as an AI Engineer, I'm primarily involved with RAG, VectorDB, LLMs, Agents i.e. the engineering aspect of AI. But I really wanted to explore the safety and strategy aspect of AI and AGI, not just the engineering aspect. So I started learning from resources like ARENA and built some projects, but I'm looking for a structured course to help build my AI Safety / AGI Strategy fundamentals and get a proper roadmap on how to go about contributing to this fast moving and fast changing field.
 
 Through this course, I want to achieve that aim and build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
 
