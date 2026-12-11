@@ -1,5 +1,0 @@
-Mini Eval: A lightweight AI safety evaluation suite for assessing answerability and sycophancy in small language models using local browser-based inference.
-
-ControlLab: An AI control research sandbox for evaluating monitoring, permission restrictions, auditing protocols and safety–utility trade-offs.
-
-AlignTune: An LLM alignment research project using PyTorch, supervised fine-tuning (SFT) and LoRA to investigate changes in answerability, sycophancy and model accuracy.
