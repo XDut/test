@@ -1,24 +1,29 @@
-1. Working as an AI Engineer, I am mainly involved with RAG, VectorDB, LLMs. But I really wanted to explore the Safety side of AI, not just the engineering side. So I started learning from resources and building my projects, but I was looking for an official program to help build my fundamentals and get a proper roadmap on how to go about contributing to the fast moving and fast changing field of in AI/AGI Safety/Strategy. 
+AGI Strategy Application:
 
-Through this course, I want to build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
+1. Working as an AI Engineer, I am mainly involved with RAG, VectorDB, LLMs ie the engineering aspect of AI. But I really wanted to explore the safety and strategy aspect of AI and AGI, not just the engineering aspect. So I started learning from resources like ARENA and built some projects, but I'm looking for a structured course to help build my AI Safety / AGI Strategy fundamentals and get a proper roadmap on how to go about contributing to this fast moving and fast changing field.
 
-[When she applied to our Alignment course in 2024, she was a data scientist at a medical device company. She wrote in her application: "I believe my skills could have a greater impact in the AI safety space, as opposed to applied ML in the medical device area."
+Through this course, I want to achieve that aim and build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
 
-The course was her first organized step into AI safety. She quit her job after completing it and went all in. Next came Cambridge AI Safety Hub, Tutke, LASR Labs. And now Apollo.]
 
 
 2. I had always wanted to contribute to AI. 
 So literally so, that I quit my job as a Data Engineer at my previous company, to prepare for AI Engineer roles for a year, and finally got into my current company as an AI Engineer. 
 I want my career to be AI-aligned, be it Core AI, Applied AI, Technical AI Safety. But I am very interested in going into Technical AI Safety in the future. Motivation also for the course, starting from scratch.
-
 Aim to build multi-agent multimodal systems (present day equivalent of AGI)
+[When she applied to our Alignment course in 2024, she was a data scientist at a medical device company. She wrote in her application: "I believe my skills could have a greater impact in the AI safety space, as opposed to applied ML in the medical device area."
+
+The course was her first organized step into AI safety. She quit her job after completing it and went all in. Next came Cambridge AI Safety Hub, Tutke, LASR Labs. And now Apollo.]
 
 
-3. Projects I’ve worked on:
-Mini-Eval: Description and link. 
 
-Started reading up ARENA Curriculum (Chapters 1, 3, 4)
-Build a project called Mini-Eval: 
+3. I started engaging with the field of Technical AI Safety in early 2026. 
+Read up ... (ARENA Chapter 1 and 3 only)
+Build 2 projects - descriptions Projects I’ve worked on:
+AGI Compass and Mini-Eval
+
+I've taken the DeepMind AGI Safety Short Course (cert no if any/marks if any)
+And I've built this project (remove the eval one) (check if its good or not)
+
 
 
 4. Skills:
@@ -26,10 +31,11 @@ Build a project called Mini-Eval:
 ML: Python, NumPy, Pandas, Scikit-learn, XGBoost, ML Algos (list:) (Eval?) (ML Intern at IIT Ropar)
 DL: PyTorch, HuggingFace Transformers, Neural Networks, Gradient Descent, Backpropagation, Loss Functions
 AI: **Deep learning and LLMs:** Familiarity with PyTorch, Hugging Face Transformers, neural networks, gradient descent, backpropagation, loss functions, LLM pretraining and supervised fine-tuning (SFT), AI engineering:** Developing AI applications, model integration, inference, architectural redesign and browser-based deployment at Amneal.
-LLM alignment and evaluation: Exploring answerability, sycophancy, behavioural metrics (Mini-Eval).
 Research and analytical thinking: Experimental design, comparative analysis, hypothesis formulation and assessment of methodological limitations.
 Systems and strategic thinking:** Balancing technical feasibility, deployment constraints and risk mitigation.
-Technical communication:** Documenting methodologies, implementations and limitations through README files.
+Technical communication:** Documenting methodologies, implementations and limitations through github README.md files.
+
+[LLM alignment and evaluation: Exploring answerability, sycophancy, behavioural metrics (Mini-Eval).]
 
 
 5. As an AI Engineer at Amneal, I was asked to build and deliver a Pharma GMP document(s) error checking / cross-checking app. I built the app in .exe format because it had requirements for which a backend would have been needed. But our IT team made it very difficult to get an app signing certificate. As it was an unsigned app, during delivering the app to the team over Teams / Outlook, it got flagged and could not be delivered.
