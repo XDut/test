@@ -1,5 +1,0 @@
-- Built a 3-in-1 banking intelligence platform integrating Generative AI, Agentic AI, Fraud Detection, Financial Forecasting and Predictive Analytics.
-- Implemented fraud and anomaly detection using Variational Autoencoders (VAE), Conditional GANs, Logistic Regression, Gradient Boosting and Isolation Forest, incorporating Explainable AI, synthetic data augmentation and model evaluation.
-- Developed probabilistic cash flow and liquidity forecasting using Gaussian GRU, Histogram Gradient Boosting, recursive time-series forecasting and financial stress testing, achieving **~39% lower MAE** against the seasonal naïve baseline on synthetic data.
-- Developed BankGPT with Hybrid RAG, persistent vector storage, document ingestion, web scraping, data lake connectivity, incremental indexing, intelligent tool routing, AI guardrails and Human-in-the-Loop (HITL) workflows.
-- Enabled configurable LLM and REST API integration, with optional LangGraph, Chronos, TimesFM and QLoRA fine-tuning support, achieving **34/34 passing automated tests**.
