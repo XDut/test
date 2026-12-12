@@ -34,7 +34,7 @@ Languages: Python
 DS: NumPy, Pandas
 ML: Scikit-learn, XGBoost, MLflow, Model Evaluation
 DL: PyTorch, Neural Networks, Hugging Face Transformers
-AI: LLMs, RAG, Embeddings, Vector Databases(Qdrant), Retrieval, LangChain, Prompt Engineering, Document Intelligence
+AI: LLMs, RAG, Embeddings, Vector Databases (Qdrant), Retrieval, LangChain, Prompt Engineering, Document Intelligence
 Deployment: ONNX, Inference, Docker, FastAPI
 Research: Hypothesis Formulation, Experimental Design, Comparative Analysis, Risk Mitigation
 Communication: Technical Communication, Technical Documentation, Research Communication
@@ -45,7 +45,7 @@ Communication: Technical Communication, Technical Documentation, Research Commun
 
 So I reverse-engineered the entire app into a web-based HTML application, ensuring all core functionalities were preserved, replacing PyMuPDF with PDF.js, RapidOCR with PaddleOCR/ONNX Runtime Web, Python Rules/Logic with JS Rules/Logic, SQLite-based Local Cache with IndexedDB, Native Windows (x64) Executable to JS with WebAssembly (WASM). This involved overcoming several technical challenges and despite the limitations and complexities, I successfully delivered the app within the stipulated timeline.
 
-The Technical Writing team uses it daily now for checking for errors in mass locally in their GMP Documents.
+The MS&T and Technical Writing teams now use it on a daily basis to locally check for errors in their GMP Documents.
 
 
 
