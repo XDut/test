@@ -3,23 +3,17 @@ AGI Strategy Application:
 
 
 
-1. Working as an AI Engineer, I'm primarily involved with RAG, VectorDB, LLMs, Agents i.e. the engineering aspect of AI. But I really wanted to explore the safety and strategy aspect of AI and AGI, not just the engineering aspect. So I started learning from resources like ARENA and built some projects, but I'm looking for a structured course to help build my AI Safety / AGI Strategy fundamentals and get a proper roadmap on how to go about contributing to this fast moving and fast changing field.
-
-Through this course, I want to achieve that aim and build a roadmap for contributing to steering AI to a better future and aligning it to make it safe.
-
+1. Working as an AI Engineer, I'm primarily involved with RAG, VectorDB, LLMs, Agents i.e. the engineering aspect of AI. But I really wanted to explore the safety and strategy aspect of AI and AGI, not just the engineering aspect. So I started learning from online resources and built projects, but I was looking for a structured course which would help me build my fundamentals in this domain, get a proper roadmap on how to go about contributing to this field to steer/align AI to a safer path.
+Through this course, I want to achieve that aim.
 
 
 
 2. In college, I always wanted to contribute to AI. I had always wanted to contribute to AI. 
 My first job was not aligned with my AI goals, because it was plain cloud-based data engineering, so I left that job after some time because I was not enjoying it, prepped for some time, and got the job as AI Engineer in my current company. Here's I've built several AI-based automation tools for multiple-teams. 
-
 So literally so, that I quit my job as a Data Engineer at my previous company, to prepare for AI Engineer roles for a year, and finally got into my current company as an AI Engineer. 
-
 I am very interested in going into Technical AI Safety in the future. Motivation also for the course, starting from scratch.
 Aim to build multi-agent multimodal systems (present day equivalent of AGI)
-
 I believe my skills could have a greater impact in the AI safety space, as opposed to applied AI in pharmaceuticals.
-
 Aim to get into a Frontier AI Lab in the near future.
 
 (this one re-written, submit by today)
@@ -33,15 +27,17 @@ And I've also built a project pertaining to AGI strategy called AGI Compass. It 
 
 
 
-4. Skills:
+4. 
+Technical Skills:
 
-ML: Python, NumPy, Pandas, Scikit-learn, XGBoost
-DL: PyTorch, HuggingFace Transformers, Neural Networks, Gradient Descent, Backpropagation, Loss Functions
-AI: **Deep learning and LLMs:** Familiarity with PyTorch, Hugging Face Transformers, neural networks, gradient descent, backpropagation, loss functions, LLM pretraining and supervised fine-tuning (SFT), AI engineering:** Developing AI applications, model integration, inference, architectural redesign and browser-based deployment at Amneal.
-Research and analytical thinking: Experimental design, comparative analysis, hypothesis formulation, methodological limitations assessment.
-Systems and strategic thinking: Balancing technical feasibility, deployment constraints and risk mitigation.
-Technical communication: Documenting methodologies, implementations and limitations through github README.md files.
-
+Languages: Python
+DS: NumPy, Pandas
+ML: Scikit-learn, XGBoost, MLflow, Model Evaluation
+DL: PyTorch, Neural Networks, Hugging Face Transformers
+AI: LLMs, RAG, Embeddings, Vector Databases(Qdrant), Retrieval, LangChain, Prompt Engineering, Document Intelligence
+Deployment: ONNX, Inference, Docker, FastAPI
+Research: Hypothesis Formulation, Experimental Design, Comparative Analysis, Risk Mitigation
+Communication: Technical Communication, Technical Documentation, Research Communication
 
 
 
