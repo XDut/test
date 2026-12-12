@@ -22,14 +22,13 @@ I believe my skills could have a greater impact in the AI safety space, as oppos
 
 Aim to get into a Frontier AI Lab in the near future.
 
+(this one re-written, submit by today)
 
 
 
-3. I've recently delved into AI Safety.
-I've taken the Google DeepMind AGI Safety Course.
-And I've build a project pertaining to AGI strategy. 
-AGI Compass - An interactive framework exploring AGI strategy through AI developer competition, capability trajectories, systemic risks, and safety interventions.
-(https://github.com/XDut/AGI-Compass)
+3. 
+I've taken the Google DeepMind AGI Safety Course. Learnt about .....
+And I've also built a project pertaining to AGI strategy called AGI Compass. It is an interactive framework exploring AGI strategy through AI developer competition, capability trajectories, systemic risks, and safety interventions. Here's the link: https://github.com/XDut/AGI-Compass
 
 
 
