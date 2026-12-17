@@ -1,0 +1,1 @@
+Engineered a hybrid AI system leveraging Tesseract.js, PaddleOCR, and ONNX Runtime Web, incorporating dual-engine OCR verification, confidence-based validation, conditional model inference, IndexedDB caching, and deterministic GMP rule-based processing for automated pharmaceutical document reconciliation and discrepancy detection.
