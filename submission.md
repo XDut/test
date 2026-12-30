@@ -191,7 +191,7 @@ The current prototype automatically measures decision-level performance. Evidenc
 
 To translate the research hypothesis into a practical experiment, I have prepared a Python-based evaluation framework supporting Gemini API and local LLMs through Ollama, including Qwen models.
 
-**GitHub repository:** [Fact-Checking Taste — Evaluation Dataset and Scaffold](https://github.com/YOUR_USERNAME/factchecking-taste-eval)
+**GitHub repository:** [Fact-Checking Taste — Evaluation Dataset and Scaffold](https://github.com/XDut/factchecking-taste-eval)
 
 The repository contains the following components:
 
